@@ -1,0 +1,1 @@
+{"id":"/scv_strategy_brief.md","path":"/scv_strategy_brief.md","sha":"b2efc8e5fe76f74dd823663520aef7ea212f1480","mime_type":"text/markdown","size":5137,"site_id":"49faa835-d0d8-4986-a2d4-f94741cb44dd","deploy_id":"69bc8f21c90cae04354e59b6"}
